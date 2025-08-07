@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/rbbackground"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/textView3"
+        android:layout_width="300dp"
+        android:layout_height="30dp"
+        android:layout_marginTop="500dp"
+        android:text="Você pode me contar qualquer coisa."
+        android:textAlignment="center"
+        android:textColor="#126275"
+        android:textColorHighlight="#126275"
+        android:textColorHint="#126275"
+        android:textColorLink="#126275"
+        android:textSize="16sp"
+        app:autoSizeMaxTextSize="25px"
+        app:autoSizeMinTextSize="20px"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.497"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <TextView
+        android:id="@+id/mathTitle"
+        android:layout_width="300dp"
+        android:layout_height="30dp"
+        android:layout_marginTop="16dp"
+        android:autoText="false"
+        android:text="Escolha a operação:"
+        android:textAlignment="center"
+        android:textColor="#126275"
+        android:textSize="16sp"
+        app:autoSizeMaxTextSize="25px"
+        app:autoSizeMinTextSize="16px"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.585"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView3" />
+
+
+    <Spinner
+        android:id="@+id/operationSpinner"
+        android:layout_width="160dp"
+        android:layout_height="40dp"
+        android:layout_marginStart="30dp"
+        android:layout_marginTop="15dp"
+        android:layout_marginEnd="15dp"
+        android:popupBackground="#022f38"
+        android:textColor="#022F38"
+        android:textSize="16sp"
+        android:visibility="visible"
+        app:layout_constraintEnd_toStartOf="@+id/operand1EditText"
+        app:layout_constraintHorizontal_bias="0.491"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/mathTitle" />
+
+    <EditText
+        android:id="@+id/operand1EditText"
+        android:layout_width="70dp"
+        android:layout_height="40dp"
+        android:layout_marginEnd="15dp"
+        android:hint="x"
+        android:textColor="#022F38"
+        android:textSize="16sp"
+        android:inputType="numberDecimal"
+        android:textAlignment="center"
+        app:layout_constraintBaseline_toBaselineOf="@+id/operationSpinner"
+        app:layout_constraintEnd_toStartOf="@+id/operand2EditText" />
+
+    <EditText
+        android:id="@+id/operand2EditText"
+        android:layout_width="70dp"
+        android:layout_height="40dp"
+        android:layout_marginEnd="30dp"
+        android:hint="y"
+        android:textColor="#022F38"
+        android:textSize="16sp"
+        android:inputType="numberDecimal"
+        android:textAlignment="center"
+        app:layout_constraintBaseline_toBaselineOf="@+id/operand1EditText"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <Button
+        android:id="@+id/calculateButton"
+        android:layout_width="130dp"
+        android:layout_height="49dp"
+        android:layout_marginTop="15dp"
+        android:backgroundTint="#126275"
+        android:fontFamily="sans-serif"
+        android:text="Calcular"
+        android:textAlignment="center"
+        android:textColor="#FFFFFF"
+        android:textColorLink="#215B66"
+        android:textSize="18dp"
+        android:textStyle="bold"
+        app:iconTint="#022f38"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/operationSpinner"
+        app:rippleColor="#022f38"
+        app:strokeColor="#022f38" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
